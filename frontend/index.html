@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Reservation System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">
+            Bus Reservation
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#search">Search Bus</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <div class="hero-content">
+        <h1>Book Your Bus Ticket Online</h1>
+
+        <p>
+            Fast • Safe • Comfortable
+        </p>
+
+        <a href="#search" class="btn">
+            Search Bus
+        </a>
+
+    </div>
+
+</section>
+
+<section id="search" class="search">
+
+    <h2>Search Bus</h2>
+
+    <form>
+
+        <input type="text" placeholder="From">
+
+        <input type="text" placeholder="To">
+
+        <input type="date">
+
+        <button type="submit">
+            Search
+        </button>
+
+    </form>
+
+</section>
+
+<section class="buses">
+
+    <h2>Available Buses</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>Express Travels</h3>
+            <p>Chennai → Madurai</p>
+            <p>Departure : 08:00 AM</p>
+            <p>Fare : ₹650</p>
+        </div>
+
+        <div class="card">
+            <h3>Royal Travels</h3>
+            <p>Chennai → Coimbatore</p>
+            <p>Departure : 09:30 AM</p>
+            <p>Fare : ₹850</p>
+        </div>
+
+        <div class="card">
+            <h3>Green Line</h3>
+            <p>Chennai → Trichy</p>
+            <p>Departure : 10:00 AM</p>
+            <p>Fare : ₹550</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>
+        © 2026 Bus Reservation System
+    </p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

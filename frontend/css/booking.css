@@ -1,0 +1,103 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+background:#f4f4f4;
+
+}
+
+header{
+
+background:#0077b6;
+
+padding:15px;
+
+display:flex;
+
+justify-content:space-between;
+
+color:white;
+
+}
+
+header a{
+
+color:white;
+
+text-decoration:none;
+
+}
+
+.booking{
+
+width:500px;
+
+margin:40px auto;
+
+background:white;
+
+padding:30px;
+
+border-radius:10px;
+
+box-shadow:0 0 10px rgba(0,0,0,.2);
+
+}
+
+.booking h2{
+
+margin-bottom:20px;
+
+text-align:center;
+
+}
+
+.booking input,
+.booking select{
+
+width:100%;
+
+padding:12px;
+
+margin:10px 0;
+
+}
+
+.booking button{
+
+width:100%;
+
+padding:12px;
+
+background:#0077b6;
+
+color:white;
+
+border:none;
+
+cursor:pointer;
+
+font-size:18px;
+
+}
+
+.booking button:hover{
+
+background:#023e8a;
+
+}
+
+@media(max-width:600px){
+
+.booking{
+
+width:90%;
+
+}
+
+}

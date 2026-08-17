@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Book Ticket</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link rel="stylesheet" href="css/booking.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Bus Reservation System</h1>
+
+<a href="dashboard.html">Dashboard</a>
+
+</header>
+
+<section class="booking">
+
+<h2>Passenger Details</h2>
+
+<form id="bookingForm">
+
+<input
+type="text"
+id="name"
+placeholder="Passenger Name"
+required>
+
+<input
+type="number"
+id="age"
+placeholder="Age"
+required>
+
+<select id="gender">
+
+<option>Male</option>
+
+<option>Female</option>
+
+<option>Other</option>
+
+</select>
+
+<input
+type="text"
+id="mobile"
+placeholder="Mobile Number"
+required>
+
+<select id="seat">
+
+<option>A1</option>
+<option>A2</option>
+<option>A3</option>
+<option>A4</option>
+<option>B1</option>
+<option>B2</option>
+<option>B3</option>
+<option>B4</option>
+
+</select>
+
+<button>
+
+Book Ticket
+
+</button>
+
+</form>
+
+</section>
+
+<script src="js/booking.js"></script>
+
+</body>
+
+</html>

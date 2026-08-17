@@ -1,0 +1,239 @@
+/* ===========================
+   GLOBAL STYLES
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f7fa;
+    color:#333;
+}
+
+/* ===========================
+   NAVIGATION BAR
+=========================== */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#0077b6;
+    padding:15px 60px;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+}
+
+.nav-links li{
+    margin-left:25px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#ffd60a;
+}
+
+/* ===========================
+   HERO SECTION
+=========================== */
+
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?auto=format&fit=crop&w=1400&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content h1{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:22px;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 30px;
+    background:#0077b6;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#023e8a;
+    transform:scale(1.05);
+}
+
+/* ===========================
+   SEARCH SECTION
+=========================== */
+
+.search{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.search h2{
+    margin-bottom:30px;
+    color:#0077b6;
+}
+
+.search form{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.search input{
+    padding:12px;
+    width:220px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+}
+
+.search button{
+    padding:12px 25px;
+    border:none;
+    background:#0077b6;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.search button:hover{
+    background:#023e8a;
+}
+
+/* ===========================
+   BUS CARDS
+=========================== */
+
+.buses{
+    padding:60px 40px;
+}
+
+.buses h2{
+    text-align:center;
+    color:#0077b6;
+    margin-bottom:40px;
+}
+
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#0077b6;
+    margin-bottom:15px;
+}
+
+.card p{
+    margin:8px 0;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+    background:#023e8a;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.navbar{
+    flex-direction:column;
+    padding:20px;
+}
+
+.nav-links{
+    flex-direction:column;
+    margin-top:20px;
+}
+
+.nav-links li{
+    margin:10px 0;
+}
+
+.hero-content h1{
+    font-size:34px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+.search form{
+    flex-direction:column;
+    align-items:center;
+}
+
+.search input,
+.search button{
+    width:90%;
+}
+
+.buses{
+    padding:30px 15px;
+}
+
+}

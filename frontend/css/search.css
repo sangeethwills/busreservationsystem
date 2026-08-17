@@ -1,0 +1,98 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f2f2f2;
+}
+
+header{
+background:#0077b6;
+color:white;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+header a{
+color:white;
+text-decoration:none;
+}
+
+.search-container{
+padding:30px;
+text-align:center;
+}
+
+.search-box{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.search-box input{
+padding:10px;
+width:220px;
+}
+
+.search-box button{
+padding:10px 20px;
+background:#0077b6;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+#result{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+gap:20px;
+
+padding:30px;
+
+}
+
+.bus-card{
+
+background:white;
+
+padding:20px;
+
+border-radius:8px;
+
+box-shadow:0 0 10px rgba(0,0,0,.2);
+
+}
+.bus-card button{
+
+width:100%;
+
+padding:10px;
+
+margin-top:15px;
+
+border:none;
+
+background:#0077B6;
+
+color:white;
+
+border-radius:5px;
+
+cursor:pointer;
+
+}
+
+.bus-card button:hover{
+
+background:#023E8A;
+
+}
